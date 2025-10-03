@@ -1,0 +1,12 @@
+G:\Weather Conpare\Weather Conpare\bin\Debug\Weather Conpare.exe.config
+G:\Weather Conpare\Weather Conpare\bin\Debug\Weather Conpare.exe
+G:\Weather Conpare\Weather Conpare\bin\Debug\Weather Conpare.pdb
+G:\Weather Conpare\Weather Conpare\bin\Debug\Weather Conpare.xml
+G:\Weather Conpare\Weather Conpare\obj\Debug\Weather Conpare.vbprojAssemblyReference.cache
+G:\Weather Conpare\Weather Conpare\obj\Debug\Weather_Conpare.Form1.resources
+G:\Weather Conpare\Weather Conpare\obj\Debug\Weather_Conpare.Resources.resources
+G:\Weather Conpare\Weather Conpare\obj\Debug\Weather Conpare.vbproj.GenerateResource.cache
+G:\Weather Conpare\Weather Conpare\obj\Debug\Weather Conpare.vbproj.CoreCompileInputs.cache
+G:\Weather Conpare\Weather Conpare\obj\Debug\Weather Conpare.exe
+G:\Weather Conpare\Weather Conpare\obj\Debug\Weather Conpare.xml
+G:\Weather Conpare\Weather Conpare\obj\Debug\Weather Conpare.pdb
